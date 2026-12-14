@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>4.4.3</version>
-    <url>https://github.com/Dimo3000/WeighCoilOperatorDDPub/releases/download/4.4.3/Install.exe</url>
-    <changelog>4.4.3 - Улучшил форму заказов, распознование кодов в чате, отборы в заказах и фильтра. Пересчет производительности и резки в графиках и статистике.</changelog>
+    <version>4.4.4</version>
+    <url>https://github.com/Dimo3000/WeighCoilOperatorDDPub/releases/download/4.4.4/Install.exe</url>
+    <changelog>4.4.4 - Обновление необходимое!</changelog>
     <mandatory>false</mandatory>
 </item>
 
